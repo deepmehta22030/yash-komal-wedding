@@ -1,0 +1,13 @@
+{
+  "name": "yash-komal-wedding-invitation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Yash & Komal wedding invitation website with shared RSVP and guestbook database",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1"
+  },
+  "type": "module"
+}
