@@ -85,3 +85,4 @@ The invitation's existing controls are wired: ribbon reveal, language switch, ev
 - Check the venue destination and map marker on a phone.
 - Add confirmed accommodation/contact details if you want them displayed.
 - Keep `/admin.html` and `ADMIN_ACCESS_TOKEN` private. Use a strong unique token.
+- Wedding invitation website for Yash & Komal.
